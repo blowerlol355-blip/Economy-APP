@@ -1,0 +1,30 @@
+﻿node.exe : npm error code 
+ETARGET
+En línea: 1 Carácter: 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (npm err  
+  or code ETARGET:String)    
+ [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+npm error notarget No 
+matching version found for 
+framer-motion@^9.1.8.
+npm error notarget In most 
+cases you or one of your 
+dependencies are requesting
+npm error notarget a package 
+version that doesn't exist.
+npm error A complete log of 
+this run can be found in: C:\
+Users\blowe\AppData\Local\npm
+-cache\_logs\2026-03-18T23_53
+_28_809Z-debug-0.log

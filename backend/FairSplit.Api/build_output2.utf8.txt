@@ -1,0 +1,14 @@
+﻿  Determinando los proyectos que se van a restaurar...
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 13.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+  Se ha restaurado C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj (en 2,21 s).
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 13.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+  FairSplit.Api -> C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\bin\Debug\net8.0\FairSplit.Api.dll
+
+Compilaci├│n correcta.
+
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 13.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 13.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+    2 Advertencia(s)
+    0 Errores
+
+Tiempo transcurrido 00:00:13.21

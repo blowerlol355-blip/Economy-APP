@@ -1,0 +1,19 @@
+﻿  Determinando los proyectos que se van a restaurar...
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 12.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1902: El paquete "System.IdentityModel.Tokens.Jwt" 6.25.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-59j7-ghrg-fj52
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605: Advertencia como error: Degradaci├│n del paquete detectada: System.IdentityModel.Tokens.Jwt de 7.0.3 a 6.25.0. Haga referencia al paquete directamente desde el proyecto para seleccionar una versi├│n diferente. 
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605:  FairSplit.Api -> Microsoft.AspNetCore.Authentication.JwtBearer 8.0.0 -> Microsoft.IdentityModel.Protocols.OpenIdConnect 7.0.3 -> System.IdentityModel.Tokens.Jwt (>= 7.0.3) 
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605:  FairSplit.Api -> System.IdentityModel.Tokens.Jwt (>= 6.25.0)
+  No se pudo restaurar C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj (en 699 ms).
+
+ERROR al compilar.
+
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1903: El paquete "AutoMapper" 12.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : warning NU1902: El paquete "System.IdentityModel.Tokens.Jwt" 6.25.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-59j7-ghrg-fj52
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605: Advertencia como error: Degradaci├│n del paquete detectada: System.IdentityModel.Tokens.Jwt de 7.0.3 a 6.25.0. Haga referencia al paquete directamente desde el proyecto para seleccionar una versi├│n diferente. 
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605:  FairSplit.Api -> Microsoft.AspNetCore.Authentication.JwtBearer 8.0.0 -> Microsoft.IdentityModel.Protocols.OpenIdConnect 7.0.3 -> System.IdentityModel.Tokens.Jwt (>= 7.0.3) 
+C:\Users\blowe\OneDrive\Escritorio\Codigos 2026\Economy APP\backend\FairSplit.Api\FairSplit.Api.csproj : error NU1605:  FairSplit.Api -> System.IdentityModel.Tokens.Jwt (>= 6.25.0)
+    2 Advertencia(s)
+    1 Errores
+
+Tiempo transcurrido 00:00:02.00

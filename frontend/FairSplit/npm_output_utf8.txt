@@ -1,0 +1,65 @@
+﻿node.exe : npm error code 
+ERESOLVE
+En línea: 1 Carácter: 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (npm err  
+  or code ERESOLVE:String)   
+  [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+npm error ERESOLVE unable to 
+resolve dependency tree
+npm error
+npm error While resolving: 
+fairsplit-frontend@1.0.0
+npm error Found: 
+tailwindcss@undefined
+npm error 
+node_modules/tailwindcss
+npm error   
+tailwindcss@"^3.6.7" from 
+the root project
+npm error
+npm error Could not resolve 
+dependency:
+npm error peer 
+tailwindcss@">=3.0.0 || >= 
+3.0.0-alpha.1 || >= 
+4.0.0-alpha.20 || >= 
+4.0.0-beta.1" from 
+@tailwindcss/forms@0.5.11
+npm error node_modules/@tailw
+indcss/forms
+npm error   
+@tailwindcss/forms@"^0.5.3" 
+from the root project
+npm error
+npm error Fix the upstream 
+dependency conflict, or retry
+npm error this command with 
+--force or --legacy-peer-deps
+npm error to accept an 
+incorrect (and potentially 
+broken) dependency 
+resolution.
+npm error
+npm error
+npm error For a full report 
+see:
+npm error C:\Users\blowe\AppD
+ata\Local\npm-cache\_logs\202
+6-03-18T23_46_58_942Z-eresolv
+e-report.txt
+npm error A complete log of 
+this run can be found in: C:\
+Users\blowe\AppData\Local\npm
+-cache\_logs\2026-03-18T23_46
+_58_942Z-debug-0.log
